@@ -22,25 +22,25 @@ In this setup, you would not support adding changes directly to profiles pushed 
 *Shell (CLI / Terminal) Commands:*
 
 1. On local machine, change into my Git repository: `cd cmharlow/github/ld4p/sinopia_sample_profiles`
-  a. *Have local files that mirror timestamp + branch upstream in GitHub*
-  b. *Have appropriate connection to GitHub repository via checking `git remote show origin`*
+   1. *Have local files that mirror timestamp + branch upstream in GitHub*
+   1. *Have appropriate connection to GitHub repository via checking `git remote show origin`*
 1. On master branch (you can check by entering `git checkout master`), run `git pull origin master`
-  a. *Pull all changes down (you always want to do this before starting your own branch to add changes)*
+   1. *Pull all changes down (you always want to do this before starting your own branch to add changes)*
 1. Open in editor, eyeball, add whatever. This adds your changes however on your local machine.
 1. `git checkout -b my-new-branch`
-  a. *Create your working branch*
+   1. *Create your working branch*
 1. `git status`
-  a. *Check what is new in that branch*
+   1. *Check what is new in that branch*
 1. `git add example.json`
-  a. *Add the items you want to check in*
+   1. *Add the items you want to check in*
 1. `git commit -m 'adding my new json profile'` 
-  a. *Commit them to your branch with a commit message*
+   1. *Commit them to your branch with a commit message*
 1. `git status`
-  a. *Check now what is new in that branch*
+   1. *Check now what is new in that branch*
 1. `git push origin my-new-branch`
-  a. *Push your committed changes up to your branch in the GitHub repository*
+   1. *Push your committed changes up to your branch in the GitHub repository*
 1. Go to GitHub & create a PR. Have other people review & decide to merge (or not) that PR.
-  a. *Create a Pull Request by which someone reviews and approves your changes and merges them into master*
+   1. *Create a Pull Request by which someone reviews and approves your changes and merges them into master*
 1. For Sinopia, after the above, a credential team member might then re-submit any updated or new profiles & resource templates to Sinopia through the UI (or, eventually, programmatically)
 1. `git checkout master | git pull origin master`
-  a. Start with step 3 all over again.
+   1. Start with step 3 all over again.
