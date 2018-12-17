@@ -43,4 +43,4 @@ In this setup, you would not support adding changes directly to profiles pushed 
    1. *Create a Pull Request by which someone reviews and approves your changes and merges them into master*
 1. For Sinopia, after the above, a credential team member might then re-submit any updated or new profiles & resource templates to Sinopia through the UI (or, eventually, programmatically)
 1. `git checkout master | git pull origin master`
-   1. Start with step 3 all over again.
+   1. *Start the process all over again.*
