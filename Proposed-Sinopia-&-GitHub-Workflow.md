@@ -6,7 +6,7 @@ This is a proposal for editing and adding new profiles and resource templates on
 
 In this setup, you would not support adding changes directly to profiles pushed to Sinopia (not going through GitHub review). Those changes would be overwritten upon any new release of the 'master' copy from your team's GitHub repository.
 
-*Overview of the Process:* 
+**Overview of the Process:**
 
 1. Pull all the remote (GitHub) work locally
 1. Make a new Branch
@@ -19,7 +19,7 @@ In this setup, you would not support adding changes directly to profiles pushed 
 1. Member of team then updates their team's Sinopia profiles with files in Master
 1. Start again at bullet point 1
 
-*Shell (CLI / Terminal) Commands:*
+**Shell (CLI / Terminal) Commands:**
 
 1. On local machine, change into my Git repository: `cd cmharlow/github/ld4p/sinopia_sample_profiles`
    1. *Have local files that mirror timestamp + branch upstream in GitHub*
